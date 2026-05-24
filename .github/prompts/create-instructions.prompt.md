@@ -1,0 +1,4 @@
+agent: Instructions Generator
+
+<!-- Tip: Use /create-prompt in chat to generate content with agent assistance -->
+Take the information below and generate an agent instructions .md file for it in the /docs directory. If the .md filename is provided, use that, otherwise generate an appropriate filename based on the generated content. make sure the instructions are conscise and not too long. Make sure to update te AGENTS.md file to refer the new docs file. If no information provided below, prompt the user to give you the necessary information about the  layer of architecture or the coding standards to document.
